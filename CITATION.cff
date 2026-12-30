@@ -1,22 +1,21 @@
 cff-version: 1.2.0
-message: "If you use the Cyber Master Series — Certification Study Series in teaching, research, training, or professional development, please cite the project and author."
-title: "Cyber Master Series — Certification Study Series"
+message: "For a single guide, cite Taher Amine ELHOUARI, the guide title, edition and release URL. Use this record for the collection."
+title: "Cyber Master Series — Certification Study Guides"
 authors:
   - family-names: "ELHOUARI"
     given-names: "Taher Amine"
-website: "https://www.taheramine.org/"
+    website: "https://taheramine.org/"
+url: "https://taheramine.org/cyber-master-series/certification-guides/"
 repository-code: "https://github.com/MrTaherAmine/cyber-master-series-certification-guides"
-license: "CC-BY-NC-4.0"
+license: CC-BY-NC-4.0
+abstract: "Independent Community Editions for cybersecurity, cloud security and project management certification study."
 keywords:
   - cybersecurity
-  - certification
-  - study guides
+  - cloud security
+  - project management
+  - certification study guides
+  - ISO 21502 Lead Project Manager
+  - PMP
   - CISSP
   - CCSP
   - Certified in Cybersecurity
-  - PMP
-  - ISO 27001
-  - ISO 27005
-  - governance
-  - risk
-  - cyber resilience

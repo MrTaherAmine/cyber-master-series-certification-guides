@@ -1,52 +1,38 @@
-# Contributing to the Cyber Master Series — Certification Study Series
+[![Cyber Master Series • Certification Study Guides](assets/cms-guides.png)](README.md)
 
-Thank you for helping improve the free Certification Study Series created by Taher Amine ELHOUARI.
+[Guide catalog](README.md#choose-your-guide) · [Release history](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/releases) · [Report an issue](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/issues/new)
 
-## What you can report
+# Contributing to Cyber Master Series
 
-- Incorrect or outdated certification/exam information
-- A changed official exam outline, blueprint, objective, policy, or reference
-- Technical inaccuracies
-- Ambiguous or confusing explanations
-- Broken links
-- Accessibility or usability issues
-- Typos and formatting problems
-- Suggestions for future certification/standards guides
+Found a mistake while studying? [Search existing issues](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/issues) first. If someone has already reported it, add any new evidence to that discussion.
 
-## Source expectations
+## What to include
 
-For factual or exam-related corrections, include a public authoritative source whenever possible. Preferred sources are the certification owner, standards body, official documentation, or another primary source.
+| Report | Details that help reproduce or verify it |
+| --- | --- |
+| Technical correction | Guide, edition, page or objective, proposed change and primary source |
+| Exam update | Official announcement, effective date and affected editions |
+| Broken link or display issue | URL, device, browser and a screenshot with personal details removed |
+| New guide request | Credential, public outline and the problem the guide would help you solve |
 
-## What must not be submitted
+## Copy this into a new issue
 
-Do **not** submit:
+```text
+Guide and edition:
+Page, objective or URL:
+What I noticed:
+Suggested change:
+Public source or steps to reproduce:
+```
 
-- exam dumps or braindumps;
-- recalled live-exam questions or answers;
-- material covered by a certification body's candidate NDA/confidentiality rules;
-- leaked, stolen, or restricted exam content;
-- copied pages or substantial passages from copyrighted books, courses, or paid training material;
-- proprietary organizational information or confidential client material.
+[Open an issue →](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/issues/new)
 
-Issues containing such material may be closed or removed.
+## Keep reports safe to share
 
-## How to contribute
+Use your own words. Leave out recalled exam questions, answer keys from live exams, exam dumps, restricted course material, copied standards text and confidential client information. Link to the publisher’s public page when a source requires a subscription. The maintainer may remove restricted material.
 
-This repository is primarily a public documentation and issue-tracking hub. The interactive HTML source and DOCX masters are maintained privately.
+## How corrections reach readers
 
-1. Search existing issues to avoid duplicates.
-2. Open the most appropriate issue template.
-3. Identify the guide and edition affected.
-4. Explain the problem clearly.
-5. Provide the authoritative source or rationale.
-6. Do not include protected exam content.
+Taher Amine ELHOUARI reviews suggestions and makes the final editorial decisions. The editable Word masters and website source stay private. Accepted corrections can appear in a later [edition](CHANGELOG.md).
 
-## Editorial control
-
-All suggested changes are reviewed before inclusion. Acceptance of an issue or suggestion does not guarantee publication, and final editorial decisions remain with the project author/maintainer.
-
-## Contact
-
-Website: https://www.taheramine.org/  
-LinkedIn: https://www.linkedin.com/in/MrTaherAmine/  
-Email: contact@taheramine.org
+For private inquiries, contact [Taher Amine ELHOUARI](mailto:contact@taheramine.org) or visit [TaherAmine.org](https://taheramine.org/).

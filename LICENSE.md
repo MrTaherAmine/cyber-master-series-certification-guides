@@ -1,16 +1,16 @@
+[![Cyber Master Series • Certification Study Guides](assets/cms-guides.png)](README.md)
+
+[Guide catalog](README.md#choose-your-guide) · [Release history](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/releases) · [Report an issue](https://github.com/MrTaherAmine/cyber-master-series-certification-guides/issues/new)
+
 # License
 
 ## Cyber Master Series — Certification Study Series
 
-Unless a specific file or release states otherwise, original content published by **Taher Amine ELHOUARI** as part of the **Cyber Master Series — Certification Study Series** is licensed under the:
+Unless a specific file or release states otherwise, original content published by **Taher Amine ELHOUARI** as part of the **Cyber Master Series — Certification Study Series** is licensed under the following terms.
 
 **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**
 
-Official license information:  
-https://creativecommons.org/licenses/by-nc/4.0/
-
-Legal code:  
-https://creativecommons.org/licenses/by-nc/4.0/legalcode
+[License summary](https://creativecommons.org/licenses/by-nc/4.0/) · [Full legal code](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
 
 ### In practical terms
 
@@ -18,9 +18,9 @@ You may share and adapt the original licensed material for **non-commercial purp
 
 ### Attribution
 
-A suitable attribution is:
+For example, an adaptation of the project management guide could credit the source this way.
 
-> Cyber Master Series — Certification Study Series, by Taher Amine ELHOUARI — https://www.TaherAmine.org/
+> Adapted from [ISO 21502 Lead Project Manager, 2027.1 Community Edition](https://taheramine.org/cyber-master-series/certification-guides/iso-21502/study/) by Taher Amine ELHOUARI, Cyber Master Series. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Examples shortened for classroom discussion.
 
 ### Important exclusions
 
