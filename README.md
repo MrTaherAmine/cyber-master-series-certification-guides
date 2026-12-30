@@ -10,10 +10,11 @@
 
 ## Choose your guide
 
-Start with **CC** for security fundamentals, **CCSP** for cloud security or **CISSP** for broader security leadership. For project delivery, **PMP** follows the exam tasks and **ISO 21502** shows how to apply the guidance during a rollout.
+For an information security management system (ISMS), start with **ISO/IEC 27001 Lead Implementer**. Choose **CC** for security fundamentals, **CCSP** for cloud security or **CISSP** for broader security leadership. For project delivery, **PMP** follows the exam tasks and **ISO 21502** shows how to apply the guidance during a rollout.
 
 | Guide | Edition | Basis | Study |
 | --- | --- | --- | --- |
+| **ISO/IEC 27001** · Lead Implementer | 2027.1 | 2022 + Amd 1:2024 | [Web](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/) · [PDF](guides/iso-27001-li/Cyber-Master-Series-ISO-IEC-27001-Lead-Implementer-2027.1-Community-Edition.pdf) |
 | **ISO 21502** | 2027.1 | ISO 21502:2020 | [Web](https://taheramine.org/cyber-master-series/certification-guides/iso-21502/study/) · [PDF](guides/iso-21502/Cyber-Master-Series-ISO-21502-Lead-Project-Manager-2027.1-Community-Edition.pdf) |
 | **PMP** | 2027.1 | July 2026 | [Web](https://taheramine.org/cyber-master-series/certification-guides/pmp/study/) · [PDF](guides/pmp/Cyber-Master-Series-PMP-Study-Guide-2027.1.pdf) |
 | **CISSP** | 2027.1 | 15 Apr 2027 | [Web](https://taheramine.org/cyber-master-series/certification-guides/cissp/study/) · [PDF](guides/cissp/Cyber-Master-Series-CISSP-Study-Guide-2027.1.pdf) |
@@ -23,7 +24,15 @@ Start with **CC** for security fundamentals, **CCSP** for cloud security or **CI
 > [!TIP]
 > **Get the next edition.** Star this repository to save it. Select **Watch → Custom → Releases → Apply** for release notifications.
 
-## Featured guide · ISO 21502 Lead Project Manager
+## Featured guide · ISO/IEC 27001 Lead Implementer
+
+A contractor leaves on Friday. On Monday their session still works, even though every access ticket is green. Follow the investigation at Northbank Payroll, a fictional company, from the first risk assessment to the certification audit.
+
+[**Read online →**](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/) · [**Open the 71-page PDF →**](guides/iso-27001-li/Cyber-Master-Series-ISO-IEC-27001-Lead-Implementer-2027.1-Community-Edition.pdf)
+
+[Exam map](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-3) · [Statement of Applicability](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-18) · [Workshops](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-35) · [Annex A](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-42) · [Practice questions](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-55) · [Answers](https://taheramine.org/cyber-master-series/certification-guides/iso-27001-li/study/#page-62)
+
+## ISO 21502 Lead Project Manager
 
 **120 agents attended training. Only 48 use the platform consistently. What would you tell the sponsor?**
 
@@ -76,7 +85,7 @@ Study all 26 tasks in the July 2026 PMI examination outline. Explore [People](ht
 
 ## Roadmap
 
-- **Next guides** · ISO/IEC 27001:2022 Lead Implementer and ISO/IEC 27005 Risk Manager
+- **Next guide** · ISO/IEC 27005 Risk Manager
 - **Learning resources** · Scenario-based questions, quick revision guides and French editions
 
 ## Corrections and contributions
